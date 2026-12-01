@@ -8,7 +8,7 @@ Bassarbek Shynggyskhan, KBTU Computer Systems and Software.
 
 - Bolt project: https://bolt.new/~/sb1-z37s474t
 - GitHub repository: https://github.com/ROCK032/tsis01-24B030998
-- Public website: deployment pending.
+- Public website: https://bassarbek-portfolio.freedev.app/
 
 ## Scope
 

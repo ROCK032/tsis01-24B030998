@@ -2,7 +2,7 @@
   "student_id": "24B030998",
   "full_name": "Bassarbek Shynggyskhan",
   "group": "Tue, 13 - 16",
-  "site_url": "https://",
+  "site_url": "https://bassarbek-portfolio.freedev.app/",
   "repo_url": "https://github.com/ROCK032/tsis01-24B030998",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt",
@@ -14,6 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Previous school and personal extracurricular details are pending confirmation."
+    "Previous school and personal extracurricular details are pending confirmation.",
+    "A separate user test with another person has not been recorded."
   ]
 }

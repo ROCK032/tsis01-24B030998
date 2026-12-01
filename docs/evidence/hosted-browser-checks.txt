@@ -1,0 +1,30 @@
+Hosted browser checks
+Date: 2026-12-01, UTC+5
+Browser: Google Chrome
+URL: https://bassarbek-portfolio.freedev.app/
+
+T-17 — PASS. Live URL loaded via HTTPS. All eight required sections were present.
+Desktop viewport: 1172 by 828 px. Document width: 1157 px.
+Background rgb(10, 21, 38) confirmed the stylesheet was applied.
+The English language button was selected on load. Three GitHub links used HTTPS.
+The working language switches confirmed both deferred JavaScript files were applied.
+
+T-18 — PASS. KK activated at 375 by 850 px. HTML lang="kk".
+Education displayed "Білім". Document title ended in "Студент портфолиосы".
+The Kazakh meta description loaded. Only lang-kk was pressed.
+
+T-19 — PASS. RU activated at 375 by 850 px. HTML lang="ru".
+Education displayed "Образование". Document title ended in "Портфолио студента".
+The Russian meta description loaded. Only lang-ru was pressed.
+
+T-20 — PASS. EN activated at 375 by 850 px. HTML lang="en".
+Education displayed "Education". Document title ended in "Student Portfolio".
+The English meta description loaded. Only lang-en was pressed.
+
+T-21 — PASS. The Education navigation link set #education at mobile width.
+All three mobile views had a document width of 360 px at a 375 px viewport.
+No horizontal overflow was present. The desktop viewport was restored afterward.
+
+T-22 — PASS. Tab focused the skip-link. Enter focused main and set #main.
+
+T-23 — PASS. RU remained selected after reload, including at the #education anchor.
