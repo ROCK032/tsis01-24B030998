@@ -2,7 +2,7 @@
 
 ## Automated checks
 
-Fourteen automated checks passed on 2026-12-01. The run checks the static HTML and CSS structure and executes the production JavaScript in a Node DOM fixture. The output is in `docs/evidence/automated-checks.txt`, and individual results are in `tests.csv`.
+Sixteen automated checks passed on 2026-12-01. The run checks the static HTML and CSS structure and executes the production JavaScript in a Node DOM fixture. The output is in `docs/evidence/automated-checks.txt`, and individual results are in `tests.csv`.
 
 The fixture verifies all locale strings, metadata and labels, language persistence, blocked storage, and the fallback for an unrecognized locale. Source checks cover the skip-link target, focus styling, section IDs, relative assets and the HTTPS contact link. GitHub returned both named coursework repositories. T-05 verifies that the Education anchor exists. The full 375 px browser test for AC-05 is pending.
 
@@ -18,6 +18,8 @@ Pending. The local HTTP address timed out from Chrome. Repeat on the published s
 | Navigation landmark labels stayed English when users chose another language. | Localize the landmark labels alongside visible text and document metadata. | T-01, T-02, T-08, T-13 |
 | The skip link pointed at a main landmark without an explicit focus target. | Make the main element focusable by adding `tabindex="-1"`. | T-11. Keyboard behavior still needs a browser check. |
 | The first version probed browser storage with a write at page load. | Read the saved preference in a guarded block and write only after the visitor changes language. | T-07, T-09 |
+
+T-15 verifies that missing translations fall back to English. T-16 verifies the static fallback when the locale asset does not load.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 

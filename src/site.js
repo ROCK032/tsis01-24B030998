@@ -1,6 +1,8 @@
 (() => {
   "use strict";
 
+  if (typeof SITE_CONTENT === "undefined") return;
+
   const storageKey = "portfolio-lang";
   const defaultLanguage = "en";
   const languageNav = document.querySelector(".lang-nav");
@@ -19,11 +21,16 @@
 
   function applyLanguage(language) {
     const strings = SITE_CONTENT[language];
+    const fallback = SITE_CONTENT[defaultLanguage];
     textNodes.forEach((node) => {
-      node.textContent = strings[node.dataset.i18n];
+      const key = node.dataset.i18n;
+      const text = strings[key] ?? fallback[key];
+      if (text !== undefined) node.textContent = text;
     });
     labelNodes.forEach((node) => {
-      node.setAttribute("aria-label", strings[node.dataset.i18nLabel]);
+      const key = node.dataset.i18nLabel;
+      const label = strings[key] ?? fallback[key];
+      if (label !== undefined) node.setAttribute("aria-label", label);
     });
     buttons.forEach((button) => {
       button.setAttribute("aria-pressed", String(button.dataset.lang === language));

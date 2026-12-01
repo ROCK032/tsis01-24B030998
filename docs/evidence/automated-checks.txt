@@ -57,3 +57,11 @@ Actual: All markup keys mapped to non-empty translated strings
 T-14 PASS security
 Expected: HTTPS external URLs, local assets and no form
 Actual: All referenced local assets exist; links are HTTPS and no form is present
+
+T-15 PASS error handling
+Expected: Missing strings fall back to English without interrupting working Russian text
+Actual: English fallbacks displayed for both missing keys, Russian remained active
+
+T-16 PASS error handling
+Expected: Keep baseline English, suppress inactive language controls and produce no exception
+Actual: English baseline retained and incomplete controls stayed hidden
