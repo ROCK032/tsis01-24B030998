@@ -1,4 +1,4 @@
 URL: https://bassarbek-portfolio.freedev.app/
 Commit: v1.0
 Test credentials: not required
-Known limitations: Previous school and personal extracurricular details are pending confirmation. A separate user test with another person has not been recorded.
+Known limitations: Previous school and personal extracurricular details are pending confirmation.
