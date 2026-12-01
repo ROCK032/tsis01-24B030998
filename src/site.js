@@ -1,92 +1,51 @@
-/* Language switching, persistence and state for the portfolio page. */
-/* eslint-disable */
-
-(function () {
+(() => {
   "use strict";
 
-  var STORAGE_KEY = "portfolio-lang";
-  var SUPPORTED = ["kk", "ru", "en"];
-  var DEFAULT_LANG = "en";
+  const storageKey = "portfolio-lang";
+  const defaultLanguage = "en";
+  const languageNav = document.querySelector(".lang-nav");
+  const buttons = languageNav.querySelectorAll("[data-lang]");
+  const textNodes = document.querySelectorAll("[data-i18n]");
+  const labelNodes = document.querySelectorAll("[data-i18n-label]");
+  const description = document.querySelector('meta[name="description"]');
 
-  var storageUsable = (function () {
+  function savedLanguage() {
     try {
-      var probe = "__portfolio_probe__";
-      window.localStorage.setItem(probe, "1");
-      window.localStorage.removeItem(probe);
-      return true;
-    } catch (err) {
-      return false;
-    }
-  })();
-
-  function readSavedLang() {
-    if (!storageUsable) return null;
-    try {
-      var value = window.localStorage.getItem(STORAGE_KEY);
-      return SUPPORTED.indexOf(value) !== -1 ? value : null;
-    } catch (err) {
+      return window.localStorage.getItem(storageKey);
+    } catch {
       return null;
     }
   }
 
-  function saveLang(lang) {
-    if (!storageUsable) return;
-    try {
-      window.localStorage.setItem(STORAGE_KEY, lang);
-    } catch (err) {
-      /* Blocked mid-session: keep working without persistence. */
-    }
+  function applyLanguage(language) {
+    const strings = SITE_CONTENT[language];
+    textNodes.forEach((node) => {
+      node.textContent = strings[node.dataset.i18n];
+    });
+    labelNodes.forEach((node) => {
+      node.setAttribute("aria-label", strings[node.dataset.i18nLabel]);
+    });
+    buttons.forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.lang === language));
+    });
+    document.documentElement.lang = language;
+    document.title = strings.docTitle;
+    description.content = strings.docDescription;
   }
 
-  function detectInitialLang() {
-    var saved = readSavedLang();
-    if (saved) return saved;
-    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "";
-    var base = String(nav).slice(0, 2).toLowerCase();
-    return SUPPORTED.indexOf(base) !== -1 ? base : DEFAULT_LANG;
-  }
+  const saved = savedLanguage();
+  applyLanguage(Object.hasOwn(SITE_CONTENT, saved) ? saved : defaultLanguage);
 
-  function applyLang(lang) {
-    var dict = SITE_CONTENT[lang];
-    if (!dict) return;
-
-    var nodes = document.querySelectorAll("[data-i18n]");
-    for (var i = 0; i < nodes.length; i++) {
-      var key = nodes[i].getAttribute("data-i18n");
-      if (Object.prototype.hasOwnProperty.call(dict, key)) {
-        nodes[i].textContent = dict[key];
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const language = button.dataset.lang;
+      applyLanguage(language);
+      try {
+        window.localStorage.setItem(storageKey, language);
+      } catch {
+        // The current language still works when storage is unavailable.
       }
-    }
-
-    document.documentElement.setAttribute("lang", lang);
-    document.title = dict.docTitle;
-
-    var meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", dict.docDescription);
-
-    var buttons = document.querySelectorAll(".lang-btn[data-lang]");
-    for (var j = 0; j < buttons.length; j++) {
-      var pressed = buttons[j].getAttribute("data-lang") === lang;
-      buttons[j].setAttribute("aria-pressed", pressed ? "true" : "false");
-    }
-  }
-
-  function init() {
-    var buttons = document.querySelectorAll(".lang-btn[data-lang]");
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].addEventListener("click", function (event) {
-        var lang = event.currentTarget.getAttribute("data-lang");
-        applyLang(lang);
-        saveLang(lang);
-      });
-    }
-
-    applyLang(detectInitialLang());
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+    });
+  });
+  languageNav.hidden = false;
 })();

@@ -1,122 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Student portfolio of a Software Engineering student at KBTU: education, subjects, activities, projects and plans." />
-  <title>Student Portfolio — Software Engineering, KBTU</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bassarbek Shynggyskhan's KBTU portfolio with selected coursework in Flutter and software engineering.">
+  <title>Bassarbek Shynggyskhan | Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
-
   <header class="site-header">
-    <div class="page">
-      <p class="kicker" data-i18n="kicker">KBTU · Software Engineering · TSIS #01</p>
-      <nav class="lang-nav" aria-label="Language">
-        <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false">Қазақша</button>
-        <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false">Русский</button>
-        <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" aria-pressed="true">English</button>
+    <div class="page header-row">
+      <a class="wordmark" href="#intro">
+        <span class="monogram" aria-hidden="true">BS</span>
+        <span>Bassarbek</span>
+      </a>
+      <nav class="section-nav" aria-label="Main navigation" data-i18n-label="mainNav">
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <nav class="lang-nav" aria-label="Language" data-i18n-label="languageNav" hidden>
+        <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false" lang="kk" aria-label="Қазақша">KK</button>
+        <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false" lang="ru" aria-label="Русский">RU</button>
+        <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" aria-pressed="true" lang="en" aria-label="English">EN</button>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="page">
-    <h1 class="editorial-heading" data-i18n="heading">Portfolio of a Software Engineering Student</h1>
-    <p class="lede" data-i18n="subheading">A working portfolio for the Web Technologies course. Sample content is shown; verified materials will replace it over time.</p>
-
-    <nav class="section-nav" aria-label="Sections">
-      <a href="#intro" data-i18n="nav.intro">Introduction</a>
-      <a href="#education" data-i18n="nav.education">Education</a>
-      <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
-      <a href="#activities" data-i18n="nav.activities">Activities</a>
-      <a href="#projects" data-i18n="nav.projects">Projects</a>
-      <a href="#plans" data-i18n="nav.plans">Plans</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
-      <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
-    </nav>
-
-    <section id="intro" data-section="intro" aria-labelledby="intro-h">
-      <h2 id="intro-h" data-i18n="intro.title">Introduction</h2>
-      <p data-i18n="intro.p1">Sample text. Hello — I am a student of the Software Engineering program at the Kazakh-British Technical University. I study how reliable web applications are designed, built and maintained.</p>
-      <p data-i18n="intro.p2">Sample text. This page collects my education path, the subjects I take, my activities, study projects and near-term plans. All names and project details below are placeholders.</p>
+  <main id="main" class="page" tabindex="-1">
+    <section class="hero" id="intro" data-section="intro" aria-labelledby="intro-h">
+      <p class="eyebrow" data-i18n="intro.kicker">KBTU student portfolio</p>
+      <h1 id="intro-h">Bassarbek<br>Shynggyskhan<span class="heading-mark" aria-hidden="true">.</span></h1>
+      <p class="lede" data-i18n="intro.body">I study Computer Systems and Software. This portfolio brings together my coursework in mobile development and software engineering.</p>
+      <a class="primary-link" href="#projects" data-i18n="intro.cta">View my projects</a>
     </section>
 
-    <section id="education" data-section="education" aria-labelledby="education-h">
-      <h2 id="education-h" data-i18n="education.title">Education</h2>
-      <dl class="stack">
-        <div class="stack-item">
-          <dt data-i18n="education.item1Term">2024 — present</dt>
-          <dd data-i18n="education.item1Detail">Bachelor of Software Engineering, Kazakh-British Technical University (sample record).</dd>
-        </div>
-        <div class="stack-item">
-          <dt data-i18n="education.item2Term">Prior studies</dt>
-          <dd data-i18n="education.item2Detail">Secondary school with an emphasis on mathematics and informatics (sample record).</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section id="subjects" data-section="subjects" aria-labelledby="subjects-h">
-      <h2 id="subjects-h" data-i18n="subjects.title">Subjects</h2>
-      <ul class="tag-list">
-        <li data-i18n="subjects.s1">Web Technologies</li>
-        <li data-i18n="subjects.s2">Programming Fundamentals</li>
-        <li data-i18n="subjects.s3">Data Structures and Algorithms</li>
-        <li data-i18n="subjects.s4">Databases</li>
-        <li data-i18n="subjects.s5">Discrete Mathematics</li>
-        <li data-i18n="subjects.s6">Academic English</li>
-      </ul>
-    </section>
-
-    <section id="activities" data-section="activities" aria-labelledby="activities-h">
-      <h2 id="activities-h" data-i18n="activities.title">Activities</h2>
-      <ul class="stack">
-        <li class="stack-item" data-i18n="activities.a1">Sample entry — weekly study group for programming practice.</li>
-        <li class="stack-item" data-i18n="activities.a2">Sample entry — participation in university student communities.</li>
-        <li class="stack-item" data-i18n="activities.a3">Sample entry — self-study of English and technical writing.</li>
-      </ul>
-    </section>
+    <div class="section-grid">
+      <section id="education" data-section="education" aria-labelledby="education-h">
+        <h2 id="education-h" data-i18n="education.title">Education</h2>
+        <p class="university" data-i18n="education.university">Kazakh-British Technical University</p>
+        <p data-i18n="education.program">Computer Systems and Software</p>
+      </section>
+      <section id="subjects" data-section="subjects" aria-labelledby="subjects-h">
+        <h2 id="subjects-h" data-i18n="subjects.title">Selected coursework</h2>
+        <ul class="tag-list">
+          <li data-i18n="subjects.se">Software Engineering</li>
+          <li data-i18n="subjects.ca">Computer Architecture</li>
+          <li data-i18n="subjects.flutter">Mobile Development with Flutter</li>
+        </ul>
+      </section>
+    </div>
 
     <section id="projects" data-section="projects" aria-labelledby="projects-h">
       <h2 id="projects-h" data-i18n="projects.title">Projects</h2>
-      <div class="project-card">
-        <h3 data-i18n="projects.p1Title">Study Project One — Personal Site</h3>
-        <p data-i18n="projects.p1Text">Sample description. A static personal page built with semantic HTML and CSS, focused on clean structure, responsive layout and accessibility. Educational work in progress.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <p class="eyebrow" data-i18n="projects.flutterType">Mobile application</p>
+          <h3 data-i18n="projects.flutterTitle">Flutter Practice 12</h3>
+          <p data-i18n="projects.flutterText">I worked on a Flutter profile app with sign-in, secure token storage and an offline notice. I tested how the app behaves when the connection drops and returns.</p>
+          <a href="https://github.com/ROCK032/flutter-2026" data-i18n="projects.flutterLink">Flutter source on GitHub</a>
+        </article>
+        <article class="project-card">
+          <p class="eyebrow" data-i18n="projects.campusType">Booking prototype</p>
+          <h3>Smart Campus Lab</h3>
+          <p data-i18n="projects.campusText">I prototyped room availability checks with Bolt and Appsmith. The booking logic checks the start time, duration and overlaps with existing reservations.</p>
+          <a href="https://github.com/ROCK032/Software-Engineering" data-i18n="projects.campusLink">Software Engineering coursework</a>
+        </article>
       </div>
-      <div class="project-card">
-        <h3 data-i18n="projects.p2Title">Study Project Two — Task Tracker</h3>
-        <p data-i18n="projects.p2Text">Sample description. A small task-list application that runs entirely in the browser and stores data locally. Practiced DOM handling and event-driven JavaScript.</p>
-      </div>
-      <div class="project-card">
-        <h3 data-i18n="projects.p3Title">Study Project Three — Course Notes</h3>
-        <p data-i18n="projects.p3Text">Sample description. A structured set of notes and examples for first-year courses, kept as plain text files and shared with classmates.</p>
-      </div>
     </section>
 
-    <section id="plans" data-section="plans" aria-labelledby="plans-h">
-      <h2 id="plans-h" data-i18n="plans.title">Plans</h2>
-      <p data-i18n="plans.p1">Sample text. In the near term I plan to deepen my knowledge of front-end development, strengthen my foundation in algorithms and databases, and replace the sample content of this portfolio with verified materials.</p>
-      <p data-i18n="plans.p2">Sample text. Longer term, I aim to take part in real team projects and an internship to apply my studies in practice.</p>
-    </section>
-
-    <section id="contact" data-section="contact" aria-labelledby="contact-h">
-      <h2 id="contact-h" data-i18n="contact.title">Contact</h2>
-      <p data-i18n="contact.p1">Sample contact block. A university e-mail address will be published here once confirmed by the student. This page intentionally has no contact form.</p>
-    </section>
-
-    <section id="privacy" data-section="privacy" aria-labelledby="privacy-h">
-      <h2 id="privacy-h" data-i18n="privacy.title">Privacy</h2>
-      <p data-i18n="privacy.p1">This page does not collect personal data, uses no third-party services and contains no tracking. The chosen interface language may be saved in your browser's local storage on this device only.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="page">
-      <p data-i18n="footer.line">© 2026 · Student portfolio, Software Engineering, KBTU · Sample content</p>
+    <div class="section-grid">
+      <section id="activities" data-section="activities" aria-labelledby="activities-h">
+        <h2 id="activities-h" data-i18n="activities.title">Learning activities</h2>
+        <p data-i18n="activities.body">In practical classes, I build prototypes, try different input values and check what happens when a user loses internet access or enters an invalid booking time.</p>
+      </section>
+      <section id="plans" data-section="plans" aria-labelledby="plans-h">
+        <h2 id="plans-h" data-i18n="plans.title">What's next</h2>
+        <p data-i18n="plans.body">I'm exploring mobile development and web applications through coursework while I decide which direction to pursue.</p>
+      </section>
     </div>
-  </footer>
 
-  <script src="content.js"></script>
-  <script src="site.js"></script>
+    <div class="section-grid last-row">
+      <section id="contact" data-section="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h" data-i18n="contact.title">Contact</h2>
+        <a class="profile-link" href="https://github.com/ROCK032" data-i18n="contact.link">GitHub profile</a>
+      </section>
+      <section id="privacy" data-section="privacy" aria-labelledby="privacy-h">
+        <h2 id="privacy-h" data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.body">This site has no tracking or forms. If you choose a language, your browser can save that preference on this device.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="page">© 2026 Bassarbek Shynggyskhan</div>
+  </footer>
 </body>
 </html>

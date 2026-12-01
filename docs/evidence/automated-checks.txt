@@ -1,0 +1,59 @@
+TSIS #01 local source checks, 2026-12-01
+HTML/CSS structural assertions and JavaScript runtime using a DOM fixture.
+Browser rendering and InfinityFree deployment were outside this run.
+
+T-01 PASS language
+Expected: Russian content, labels, title, description and lang
+Actual: All Russian values matched
+
+T-02 PASS language
+Expected: Kazakh strings and metadata including lang=kk
+Actual: All Kazakh values matched
+
+T-03 PASS content
+Expected: University, program and selected coursework present
+Actual: KBTU, Computer Systems and Software and three subjects present
+
+T-04 PASS content
+Expected: Flutter Practice 12 and Smart Campus Lab with descriptions
+Actual: Both project cards and descriptions are present
+
+T-05 PASS navigation
+Expected: Each internal link points at an existing id
+Actual: Every href fragment has a target. Mobile viewport rendering awaits browser verification.
+
+T-06 PASS links
+Expected: Contact uses the expected HTTPS GitHub profile
+Actual: Contact href matches https://github.com/ROCK032
+
+T-07 PASS storage
+Expected: Kazakh restored without another click
+Actual: KK persisted and was restored
+
+T-08 PASS language
+Expected: English content, metadata and pressed status restored
+Actual: All English values matched
+
+T-09 PASS error handling
+Expected: Language switches without a persistent preference
+Actual: RU applied and saved value stayed empty
+
+T-10 PASS error handling
+Expected: Site uses the English default
+Actual: English applied without altering the invalid value
+
+T-11 PASS accessibility
+Expected: Skip link targets focusable main and controls have a visible focus style
+Actual: Skip link, main tabindex, buttons and focus styling found
+
+T-12 PASS compatibility
+Expected: Useful content exists without JS and inert controls are hidden
+Actual: Eight content sections, static English and initially hidden language navigation found
+
+T-13 PASS localization
+Expected: Every key and its translated label have a non-empty value in all three locales
+Actual: All markup keys mapped to non-empty translated strings
+
+T-14 PASS security
+Expected: HTTPS external URLs, local assets and no form
+Actual: All referenced local assets exist; links are HTTPS and no form is present
