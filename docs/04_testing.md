@@ -12,7 +12,7 @@ Tests T-17 through T-23 passed in desktop Chrome on the public HTTPS site. The p
 
 ## Manual user testing
 
-The separate session with a second person is pending. The proposed tasks are to open the public page, change language and find the Projects section.
+On 2026-12-01, a separate visitor opened the published site in a laptop browser, switched the language and found the Projects section. Both tasks passed. The student reported the result for T-24.
 
 ## Defects and corrections
 

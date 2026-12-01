@@ -14,6 +14,6 @@ The final code review included five observations. I traced them back to the revi
 
 ## Release and next improvement
 
-I kept the prototype and the later version in separate commits. This makes it possible to compare the original result with the corrections and match review decisions to the code. The release was deployed to a free InfinityFree subdomain. Hosted Chrome checks covered the desktop view, three language selections at 375 pixels, the Education anchor and keyboard focus. The browser also retained Russian after a reload. A separate session with another person can show whether the navigation is easy to find without instructions.
+I kept the prototype and the later version in separate commits. This makes it possible to compare the original result with the corrections and match review decisions to the code. The release was deployed to a free InfinityFree subdomain. Hosted Chrome checks covered the desktop view, three language selections at 375 pixels, the Education anchor and keyboard focus. The browser also retained Russian after a reload. A separate visitor tested the live site in a laptop browser and successfully switched the language and found Projects.
 
 For the next iteration, I would add a short browser smoke test before asking for the final code review. I would have it exercise the skip link, language toggle and selected project links at the required phone width. That would connect the acceptance criteria to browser behavior earlier and make it easier to repeat the checks after a translation or layout change.
