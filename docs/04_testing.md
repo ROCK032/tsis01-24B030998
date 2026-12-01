@@ -2,7 +2,7 @@
 
 ## Automated checks
 
-Sixteen automated checks passed on 2026-12-01. The run checks the static HTML and CSS structure and executes the production JavaScript in a Node DOM fixture. The output is in `docs/evidence/automated-checks.txt`, and individual results are in `tests.csv`.
+Sixteen automated checks passed on 2026-12-01. The run checks the static HTML and CSS structure and executes the production JavaScript in a Node DOM fixture. The output is in `docs/evidence/automated-checks.txt`, and individual results are in `tests.csv`. Run `node docs/evidence/automated-checks.cjs` from the repository root to repeat the source checks.
 
 The fixture verifies all locale strings, metadata and labels, language persistence, blocked storage, and the fallback for an unrecognized locale. Source checks cover the skip-link target, focus styling, section IDs, relative assets and the HTTPS contact link. GitHub returned both named coursework repositories. T-05 verifies that the Education anchor exists. The full 375 px browser test for AC-05 is pending.
 
