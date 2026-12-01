@@ -1,0 +1,30 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,A visitor can switch between Kazakh Russian and English from the main page,high,1
+FR-02,FR,,Every essential section link label and page title is available in all three languages,high,1
+FR-03,FR,,The portfolio shows education and selected coursework,high,1
+FR-04,FR,,The portfolio describes at least two coursework projects with verified details,high,1
+FR-05,FR,,The portfolio presents student interests activities and study plans using confirmed information,high,1
+FR-06,FR,,A visitor can open the student's public GitHub profile using a contact link,high,1
+FR-07,FR,,A visitor can jump to sections from the page navigation,high,1
+FR-08,FR,,The portfolio remembers an explicit language choice when browser storage is available,medium,1
+NFR-01,NFR,,The layout fits a 375 px mobile viewport and a desktop viewport without horizontal overflow,high,1
+NFR-02,NFR,,Navigation and controls use consistent labels and have visible focus states,high,1
+NFR-03,NFR,,Main features are usable with a keyboard and semantic landmarks and headings are available,high,1
+NFR-04,NFR,,The site excludes private details credentials analytics and third-party tracking,high,1
+NFR-05,NFR,,The deployed site and its required assets load successfully over HTTPS,high,2
+NFR-06,NFR,,Locale strings are centralized and the project has setup instructions and source documentation,high,1
+NFR-07,NFR,,The site loads without application dependencies or third-party font requests,medium,2
+US-01,US,FR-01,As a visitor I want to read the portfolio in my preferred language,high,1
+US-02,US,FR-03,As an instructor I want to see where the student studies and what coursework he has done,high,1
+US-03,US,FR-04,As a visitor I want examples of the student's practical work,high,1
+US-04,US,FR-07,As a mobile visitor I want to navigate without losing my place,high,1
+US-05,US,FR-06,As a visitor I want to find a public professional contact,high,1
+US-06,US,FR-08,As a returning visitor I want the portfolio to remember my language,medium,1
+AC-01,AC,US-01,"Given the English homepage, When I select RU, Then headings, navigation, the page title and the document language update to Russian.",high,1
+AC-02,AC,US-01,"Given the homepage, When I select KK, Then every essential section and control has Kazakh text and the document language is kk.",high,1
+AC-03,AC,US-02,"Given the homepage, When I open Education and Coursework, Then I can find KBTU, Computer Systems and Software and selected coursework.",high,1
+AC-04,AC,US-03,"Given the project section, When I read the project entries, Then I can identify Flutter Practice 12 and Smart Campus Lab and their purpose.",high,1
+AC-05,AC,US-04,"Given a 375 px viewport, When I use the education navigation link, Then the page scrolls to Education with no horizontal overflow.",high,1
+AC-06,AC,US-05,"Given the contact section, When I activate GitHub, Then I reach the student's public profile over HTTPS.",high,1
+AC-07,AC,US-06,"Given a browser that allows local storage, When I select a language and reload, Then the selected language stays active.",medium,1
+AC-08,AC,US-01,"Given the Russian or Kazakh homepage, When I select EN, Then text, navigation, page metadata and the document language update to English.",high,1

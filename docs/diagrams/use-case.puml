@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+actor "Portfolio visitor" as Visitor
+rectangle "Personal portfolio" {
+  usecase "Choose language" as Language
+  usecase "Browse education and projects" as Browse
+  usecase "Open GitHub profile" as Contact
+  usecase "Restore language preference" as Restore
+}
+Visitor --> Language
+Visitor --> Browse
+Visitor --> Contact
+Visitor --> Restore
+@enduml

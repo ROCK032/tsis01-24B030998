@@ -1,0 +1,13 @@
+@startuml
+component "Portfolio page" as Page
+component "Stylesheet" as Styles
+component "Language controller" as Languages
+component "Locale strings" as Strings
+database "Browser local storage" as Storage
+cloud "GitHub profile" as GitHub
+Page --> Styles : responsive layout
+Page --> Languages : language controls
+Languages --> Strings : text and metadata
+Languages --> Storage : optional preference
+Page --> GitHub : contact link
+@enduml
