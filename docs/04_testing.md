@@ -6,6 +6,8 @@ Sixteen automated checks passed on 2026-12-01. The run checks the static HTML an
 
 The fixture verifies all locale strings, metadata and labels, language persistence, blocked storage and the fallback for an unrecognized locale. Source checks cover the skip-link target, focus styling, section IDs, relative assets and the HTTPS contact link. GitHub returned both named coursework repositories. T-05 verifies the Education anchor in the source. T-21 verifies the same anchor in the hosted layout at 375 px.
 
+On 2026-12-04, all 16 existing checks passed again in a JavaScript DOM fixture. T-25 also verified the full name, exact program name, browser title and locale persistence when switching RU → KK → EN. The published update still needs a browser check on desktop and at 375 px after deployment.
+
 ## Hosted browser checks
 
 Tests T-17 through T-23 passed in desktop Chrome on the public HTTPS site. The page showed all eight sections at a 1172 × 828 desktop viewport. At 375 × 850, the Kazakh, Russian and English buttons updated the visible section headings, page metadata and document language. Each layout fit its viewport. The Education navigation link changed the fragment to `#education`. The skip link received the first keyboard focus and moved focus to the main content. Russian remained selected after a reload.
