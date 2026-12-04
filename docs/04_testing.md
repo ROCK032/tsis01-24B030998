@@ -6,7 +6,7 @@ Sixteen automated checks passed on 2026-12-01. The run checks the static HTML an
 
 The fixture verifies all locale strings, metadata and labels, language persistence, blocked storage and the fallback for an unrecognized locale. Source checks cover the skip-link target, focus styling, section IDs, relative assets and the HTTPS contact link. GitHub returned both named coursework repositories. T-05 verifies the Education anchor in the source. T-21 verifies the same anchor in the hosted layout at 375 px.
 
-On 2026-12-04, all 16 existing checks passed again in a JavaScript DOM fixture. T-25 also verified the full name, exact program name, browser title and locale persistence when switching RU → KK → EN. The published update still needs a browser check on desktop and at 375 px after deployment.
+On 2026-12-04, all 16 existing checks passed again in a JavaScript DOM fixture. T-25 also verified the full name, exact program name, browser title and locale persistence when switching RU → KK → EN. After deploying to InfinityFree, T-26 confirmed the updated name and program were visible in RU, KK and EN at 1536 px and 375 px on the public HTTPS site. No horizontal overflow occurred, and RU remained selected when the page reloaded. The versioned translation script URL refreshes cached translations after the HTML reloads.
 
 ## Hosted browser checks
 

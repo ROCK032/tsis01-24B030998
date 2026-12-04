@@ -154,7 +154,8 @@ check("T-14", "", "security", "Inspect public links and resolve the declared sta
   const references = [...attributeValues("href"), ...attributeValues("src")];
   for (const reference of references) {
     if (/^https:\/\//.test(reference) || reference.startsWith("#")) continue;
-    assert.ok(fs.existsSync(path.join(sourceDir, reference)), reference);
+    const assetPath = reference.split(/[?#]/, 1)[0];
+    assert.ok(fs.existsSync(path.join(sourceDir, assetPath)), reference);
   }
   assert.doesNotMatch(html + css, /\bhttp:\/\//);
   assert.doesNotMatch(html, /<form\b/i);
